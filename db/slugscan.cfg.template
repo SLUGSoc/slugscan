@@ -1,5 +1,6 @@
 [Session]
 event		= eventname
+eventnum    = eventnumber
 
 [MySQL]
 username	= user

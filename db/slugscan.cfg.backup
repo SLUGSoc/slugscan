@@ -1,0 +1,9 @@
+[Session]
+event = LAN 93
+eventnum = 93
+
+[MySQL]
+username = user
+password = pass
+host = ip
+db = db
